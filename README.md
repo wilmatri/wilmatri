@@ -32,5 +32,5 @@ I enjoy transforming raw data into meaningful insights through data processing, 
 - Interactive dashboard development.
 
 ### 📫 Contact
-- Email: wilmatri3@gmail.com
+- Email: wilmatriandayani@gmail.com
 - GitHub: [@wilmatri](https://github.com/wilmatri)
