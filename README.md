@@ -1,35 +1,49 @@
-# Hi, I'm Wilma Tri Andayani! 👋
+Hi, I'm Wilma Tri Andayani! 👋
 
-### Mathematics Graduate | Aspiring Data Analyst
+Mathematics Graduate | Aspiring Data Analyst
 
 A Mathematics graduate from UIN Sunan Kalijaga Yogyakarta with an interest in data analytics, statistical analysis, and data-driven decision-making.
 
-I enjoy transforming raw data into meaningful insights through data processing, statistical methods, and visualization.
+I have experience working with data through academic research and personal projects, particularly in data processing, statistical modeling, and data visualization.
 
-### 🎓 Education
-- Bachelor of Mathematics — UIN Sunan Kalijaga Yogyakarta
+🎓 Education
 
-### 🛠️ Technical Skills
-- **Programming:** R
-- **Data Processing:** Microsoft Excel
-- **Data Analysis:** Statistical Analysis, Exploratory Data Analysis (EDA)
-- **Visualization:** Data Visualization and Dashboard Development
+Bachelor of Mathematics
+UIN Sunan Kalijaga Yogyakarta
 
-### 📊 Featured Projects
+🛠️ Technical Skills
 
-**1. Human Capital Analytics**
-- Data processing and exploratory analysis using R.
-- Human capital data analysis and visualization.
+Programming: R
 
-**2. Sharia Stock Portfolio Optimization**
-- Multi-Objective Optimization (MOO).
-- Value at Risk (VaR) analysis.
-- Portfolio risk measurement and backtesting using R.
+Data Processing: Microsoft Excel
 
-**3. Superstore Sales Dashboard**
-- Data cleaning and data processing using Microsoft Excel.
-- Sales and profit analysis.
-- Interactive dashboard development.
+Statistical Analysis: Exploratory Data Analysis (EDA), Statistical Modeling
+
+Visualization: Data Visualization, Dashboard Development
+
+Additional Tools: Tableau, SPSS, RStudio
+
+📊 Featured Projects
+
+1. Human Capital Analytics
+
+Employee performance, satisfaction, and attrition analysis using R.
+
+Data processing, exploratory analysis, and visualization.
+
+2. Banking Customer Loan Portfolio Analysis
+
+Customer profiling and loan portfolio analysis using R.
+
+Data exploration and analytical reporting.
+
+3. Sharia Stock Portfolio Optimization
+
+Multi-Objective Optimization (MOO).
+
+Value at Risk (VaR) estimation.
+
+Portfolio risk analysis and Kupiec backtesting using R.
 
 ### 📫 Contact
 - Email: wilmatriandayani@gmail.com
