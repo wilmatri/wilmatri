@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Wilma Tri Andayani! 👋
 
-<!--
-**wilmatri/wilmatri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mathematics Graduate | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+A Mathematics graduate from UIN Sunan Kalijaga Yogyakarta with an interest in data analytics, statistical analysis, and data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming raw data into meaningful insights through data processing, statistical methods, and visualization.
+
+### 🎓 Education
+- Bachelor of Mathematics — UIN Sunan Kalijaga Yogyakarta
+
+### 🛠️ Technical Skills
+- **Programming:** R
+- **Data Processing:** Microsoft Excel
+- **Data Analysis:** Statistical Analysis, Exploratory Data Analysis (EDA)
+- **Visualization:** Data Visualization and Dashboard Development
+
+### 📊 Featured Projects
+
+**1. Human Capital Analytics**
+- Data processing and exploratory analysis using R.
+- Human capital data analysis and visualization.
+
+**2. Sharia Stock Portfolio Optimization**
+- Multi-Objective Optimization (MOO).
+- Value at Risk (VaR) analysis.
+- Portfolio risk measurement and backtesting using R.
+
+**3. Superstore Sales Dashboard**
+- Data cleaning and data processing using Microsoft Excel.
+- Sales and profit analysis.
+- Interactive dashboard development.
+
+### 📫 Contact
+- Email: wilmatri3@gmail.com
+- GitHub: [@wilmatri](https://github.com/wilmatri)
